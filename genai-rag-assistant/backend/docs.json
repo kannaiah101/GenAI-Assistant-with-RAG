@@ -1,0 +1,22 @@
+[
+    {
+      "title": "Reset Password",
+      "content": "Users can reset their password from Settings > Security. Click 'Forgot Password' and follow the instructions sent to your email."
+    },
+    {
+      "title": "Refund Policy",
+      "content": "Refunds can be requested within 7 days of purchase. Refunds are processed within 5–7 business days."
+    },
+    {
+      "title": "Account Deletion",
+      "content": "Users can permanently delete their account from Settings > Privacy > Delete Account."
+    },
+    {
+      "title": "Subscription Plans",
+      "content": "We offer Basic, Pro, and Enterprise plans. Billing is monthly or yearly."
+    },
+    {
+      "title": "Contact Support",
+      "content": "Support is available via email at support@example.com or live chat 24/7."
+    }
+  ]
